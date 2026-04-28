@@ -2,7 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Sacred Union Journey',
+  title: 'Sagrada União - Área de Membros',
   description: '30 Dias de Oração Guiada para Restaurar seu Casamento',
 };
 
