@@ -3,6 +3,7 @@
 import React from 'react';
 import CustomAudioPlayer from './CustomAudioPlayer';
 import { phaseConfig } from '@/lib/content-data';
+import { Download } from 'lucide-react';
 
 interface PrayerDetailProps {
   prayer: {
@@ -50,8 +51,9 @@ export default function PrayerDetail({ prayer, onBack }: PrayerDetailProps) {
             href={`/pdfs/dia${prayer.day}-guia.pdf`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block border border-primary text-primary px-6 py-3 rounded-sm text-[0.85rem] font-body hover:bg-primary hover:text-background transition-all"
+            className="inline-flex items-center gap-2 border border-primary text-primary px-6 py-3 rounded-sm text-[0.85rem] font-body hover:bg-primary hover:text-background transition-all"
           >
+            <Download className="w-4 h-4" />
             Baixar Guia da Oração
           </a>
         </div>
