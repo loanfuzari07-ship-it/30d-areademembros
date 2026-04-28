@@ -51,7 +51,7 @@ export default function PrayerDetail({ prayer, onBack }: PrayerDetailProps) {
         <h1 className="font-headline text-[2rem] leading-tight text-[#fff8ee] mb-2">{prayer.title}</h1>
         <p className="font-body text-[0.9rem] text-[#c9a88a] leading-[1.7] mb-8">{prayer.description}</p>
         
-        <CustomAudioPlayer day={prayer.day} />
+        <CustomAudioPlayer day={prayer.day} title={prayer.title} />
 
         <div className="mt-8">
           <a 

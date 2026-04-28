@@ -4,13 +4,59 @@ import React, { useState, useRef, useEffect } from 'react';
 
 interface CustomAudioPlayerProps {
   day: number;
+  title: string;
 }
 
-export default function CustomAudioPlayer({ day }: CustomAudioPlayerProps) {
+export default function CustomAudioPlayer({ day, title }: CustomAudioPlayerProps) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const audioRef = useRef<HTMLAudioElement>(null);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    const configurarMediaSession = () => {
+      if ('mediaSession' in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: title,
+          artist: `Dia ${day}`,
+          album: '30 Dias de Oração Guiada',
+          artwork: [
+            { src: 'https://i.imgur.com/8IOihLM.jpeg', sizes: '512x512', type: 'image/jpeg' }
+          ]
+        });
+
+        navigator.mediaSession.setActionHandler('play', () => {
+          audio.play();
+        });
+
+        navigator.mediaSession.setActionHandler('pause', () => {
+          audio.pause();
+        });
+      }
+    };
+
+    const handlePlay = () => {
+      setIsPlaying(true);
+      audio.classList.add('player-ativo');
+      configurarMediaSession();
+    };
+
+    const handlePause = () => {
+      setIsPlaying(false);
+      audio.classList.remove('player-ativo');
+    };
+
+    audio.addEventListener('play', handlePlay);
+    audio.addEventListener('pause', handlePause);
+
+    return () => {
+      audio.removeEventListener('play', handlePlay);
+      audio.removeEventListener('pause', handlePause);
+    };
+  }, [day, title]);
 
   const togglePlay = () => {
     if (audioRef.current) {
@@ -19,7 +65,6 @@ export default function CustomAudioPlayer({ day }: CustomAudioPlayerProps) {
       } else {
         audioRef.current.play();
       }
-      setIsPlaying(!isPlaying);
     }
   };
 
@@ -57,6 +102,7 @@ export default function CustomAudioPlayer({ day }: CustomAudioPlayerProps) {
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleLoadedMetadata}
         onEnded={() => setIsPlaying(false)}
+        playsInline
         className="hidden"
       />
 
