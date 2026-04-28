@@ -94,24 +94,35 @@
   margin: 0 auto;
 }
 
-/* Bonus Grid Mobile Customization */
+/* Bonus Grid Global Styles */
+.bonus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.bonus-card {
+  aspect-ratio: 2/3;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #2c1a0e;
+}
+
+.bonus-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 @media (max-width: 768px) {
   .bonus-grid {
-    display: grid !important;
-    grid-template-columns: repeat(2, 1fr) !important;
-    gap: 12px !important;
-    padding: 1rem !important;
-    max-width: 100% !important;
+    gap: 10px;
+    padding: 1rem;
   }
   .bonus-card {
-    aspect-ratio: auto !important;
-    height: auto !important;
-  }
-  .bonus-card img {
-    width: 100% !important;
-    height: auto !important;
-    display: block !important;
-    border-radius: 12px !important;
+    border-radius: 12px;
   }
 }
 

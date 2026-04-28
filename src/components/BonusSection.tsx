@@ -29,12 +29,12 @@ export default function BonusSection({ onSelectBonus }: BonusSectionProps) {
 
   return (
     <section className="animate-in fade-in slide-in-from-bottom-2 duration-500 max-w-[560px] mx-auto px-6 py-6 pb-12">
-      <div className="bonus-grid md:grid-cols-2 gap-6 mb-12">
+      <div className="bonus-grid mb-12">
         {BonusContent.map((bonus) => (
           <div 
             key={bonus.id}
             onClick={() => onSelectBonus(bonus.id)}
-            className="bonus-card rounded-[16px] overflow-hidden cursor-pointer shadow-[0_8px_32px_rgba(0,0,0,0.4)] transition-transform duration-200 hover:scale-[1.03] aspect-[9/16]"
+            className="bonus-card shadow-[0_8px_32px_rgba(0,0,0,0.4)] transition-transform duration-200 hover:scale-[1.03]"
           >
             <img 
               src={bonus.image} 
@@ -51,7 +51,7 @@ export default function BonusSection({ onSelectBonus }: BonusSectionProps) {
         </div>
         <h2 className="font-headline text-[1.8rem] text-[#fff8ee] mb-4">Está sem palavras?</h2>
         <p className="font-body text-[0.9rem] text-[#c9a88a] mb-6">
-          Digite abaixo uma dificuldade ou um sentimento, e nossa ferramenta vai te ajudar a articular sua oração de hoje.
+          Escreva abaixo uma dificuldade ou um sentimento, e nossa ferramenta vai te ajudar a articular sua oração de hoje.
         </p>
         
         <textarea 
