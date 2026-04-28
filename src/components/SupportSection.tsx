@@ -31,7 +31,9 @@ export default function SupportSection() {
           Enviar E-mail
         </a>
         <a 
-          href="https://wa.me/" /* SUBSTITUIR: adicionar número do WhatsApp após wa.me/ */
+          href="https://wa.me/message/JSAQLTPYVNYOD1"
+          target="_blank"
+          rel="noopener noreferrer"
           className="bg-[#25d366] text-white font-body py-4 rounded-[4px] flex items-center justify-center gap-2 hover:opacity-90 transition-all"
         >
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
