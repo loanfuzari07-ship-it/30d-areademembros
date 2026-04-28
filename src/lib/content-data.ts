@@ -24,7 +24,7 @@ export const prayers = [
   { day: 23, phase: 4, title: "Protege o nosso lar", description: "Pedindo blindagem espiritual sobre a família e o casamento." },
   { day: 24, phase: 4, title: "Afasta tudo que nos divide", description: "Uma oração de guerra espiritual contra o que ainda separa." },
   { day: 25, phase: 4, title: "Gratidão pelo que ainda temos", description: "Reconhecendo as bênçãos que a crise fez esquecer." },
-  { day: 26, phase: 4, title: "Nos tornando um time de verdade", description: "Pedindo alinhamento de propósito entre marido e mulher." },
+  { day: 26, phase: 4, title: "Nos tornando um team de verdade", description: "Pedindo alinhamento de propósito entre marido e mulher." },
   { day: 27, phase: 4, title: "Que o amor cresça todos os dias", description: "Uma oração de plantio para um amor que dura para sempre." },
   { day: 28, phase: 4, title: "Bênção sobre o nosso casamento", description: "Declarando bênção sobre cada área da vida conjugal." },
   { day: 29, phase: 4, title: "Declaração de futuro juntos", description: "Profetizando sobre o casamento com fé e palavras de vida." },
@@ -43,36 +43,81 @@ export const BonusContent = [
     id: 1,
     title: "Desatando os Nós do Casamento",
     subtitle: "Identifique os padrões que travam seu casamento e saiba como soltar cada um.",
-    intro: "Todo casamento acumula nós invisíveis. Padrões que se repetem, silêncios que viram muros, mágoas que ninguém soltou. Este guia vai te ajudar a identificar e desatar cada um deles.",
+    intro: "Todo casamento tem nós. Momentos que endureceram, padrões que se repetem, mágoas que ficaram. Este guia não é só para ler. É para aplicar, um nó por vez.",
     image: "https://i.imgur.com/NTYfgdm.jpeg",
     accordions: [
       {
-        title: "🔴 Os 7 Nós Mais Comuns",
-        content: `
-          1. A comunicação que machuca sem querer.
-          2. A expectativa que nunca foi dita.
-          3. O silêncio que virou muro.
-          4. O controle disfarçado de cuidado.
-          5. A comparação com outros casais.
-          6. A mágoa guardada como proteção.
-          7. O distanciamento que foi virando hábito.
-        `
+        title: "🔴 Os 7 Nós Mais Comuns — Você se Identifica?",
+        content: `Marque os que você reconhece. Esses são os seus nós prioritários:
+
+☐ A comunicação que machuca sem querer. 
+Reflexão: "Você já disse algo que não quis machucar, mas machucou?"
+
+☐ A expectativa que nunca foi dita. 
+Reflexão: "Você espera que ele adivinhe o que você precisa?"
+
+☐ O silêncio que virou muro. 
+Reflexão: "Quantos dias vocês passam sem uma conversa de verdade?"
+
+☐ O controle disfarçado de cuidado. 
+Reflexão: "Você tende a querer resolver tudo pelo casal?"
+
+☐ A comparação com outros casais. 
+Reflexão: "Você já pensou 'por que o marido da fulana é assim e o meu não'?"
+
+☐ A mágoa guardada como proteção. 
+Reflexão: "Tem algo que você nunca falou mas ainda carrega?"
+
+☐ O distanciamento que virou hábito. 
+Reflexão: "Quando foi a última vez que vocês se divertiram juntos de verdade?"`
       },
       {
-        title: "🔓 Como Desatar Cada Nó",
-        content: `
-          Passo 1, Identificar: nomeie o padrão sem julgamento.
-          Passo 2, Assumir: reconheça sua parte nesse ciclo.
-          Passo 3, Soltar: uma atitude intencional por dia para quebrar o padrão.
-        `
+        title: "🔓 Como Desatar Cada Nó — 3 Passos Práticos",
+        content: `Passo 1, IDENTIFICAR: "Nomeie o padrão sem julgamento. Escreva em uma frase: qual nó aparece mais no seu casamento?" 
+Ação: "Anote agora: O nó que mais me pesa é ___"
+
+Passo 2, ASSUMIR: "Reconheça sua parte. Não para se culpar, mas para recuperar o seu poder de mudar." 
+Ação: "Complete: O que eu faço que alimenta esse padrão é ___"
+
+Passo 3, SOLTAR: "Escolha uma atitude diferente para amanhã. Pequena, concreta, possível." 
+Ação: "Amanhã eu vou ___ em vez de ___"`
       },
       {
-        title: "📋 Exercício Prático",
-        content: "Escolha um nó que você reconheceu. Escreva: O que eu faço que alimenta esse padrão? O que eu posso fazer diferente amanhã? Ore sobre isso antes de dormir."
+        title: "💬 Roteiro de Conversa para Cada Nó",
+        content: `Nó 1, comunicação: Frase: "Posso te falar como eu me senti quando isso aconteceu?" 
+Evitar: começar com acusação.
+
+Nó 2, expectativa: Frase: "Eu preciso te contar o que eu esperava e nunca falei." 
+Evitar: esperar que ele perceba sozinho.
+
+Nó 3, silêncio: Frase: "Sinto falta de conversar com você de verdade. Podemos reservar um tempo?" 
+Evitar: forçar conversa no momento errado.
+
+Nó 4, controle: Frase: "Deixa eu te pedir ajuda em vez de já resolver." 
+Evitar: tomar a frente de tudo e reclamar depois.
+
+Nó 5, comparação: Frase: "Eu sei que às vezes me comparo com outros casais. Isso não é justo com você." 
+Evitar: usar outros casais como exemplo negativo.
+
+Nó 6, mágoa guardada: Frase: "Tem algo que eu nunca falei e preciso soltar. Você consegue me ouvir?" 
+Evitar: trazer no meio de uma briga.
+
+Nó 7, distanciamento: Frase: "Quero criar um momento só nosso essa semana. Que tal ___ ?" 
+Evitar: esperar o outro tomar a iniciativa.`
+      },
+      {
+        title: "📅 Plano de 7 Dias para Desatar um Nó",
+        content: `Dia 1: Identifique o nó principal e escreva sobre ele por 5 minutos.
+Dia 2: Observe sem reagir. Quando o padrão aparecer, só anote mentalmente.
+Dia 3: Converse com Deus sobre esse nó antes de dormir.
+Dia 4: Faça uma coisa diferente do seu padrão habitual, por menor que seja.
+Dia 5: Escreva uma carta para seu marido que você não vai entregar. Solte tudo.
+Dia 6: Escolha um gesto de aproximação sem esperar nada em troca.
+Dia 7: Ore agradecendo pelo progresso, mesmo que pequeno. Celebre o processo.`
       },
       {
         title: "🙏 Oração para Desatar",
-        content: "Senhor, ilumina o que está escondido. Me mostra onde eu contribuí para os nós do meu casamento. Me dá coragem para soltar o que me prende e sabedoria para agir diferente. Amém."
+        content: "Senhor, ilumina o que está escondido em mim. Me mostra onde eu contribuí para os nós do meu casamento, sem que eu precise me punir por isso. Me dá coragem para soltar o que me prende, sabedoria para agir diferente e fé de que você pode restaurar o que parecia perdido. Amém."
       }
     ]
   },
@@ -80,28 +125,86 @@ export const BonusContent = [
     id: 2,
     title: "Conversas que Curam",
     subtitle: "Roteiros práticos para as conversas mais difíceis do casamento.",
-    intro: "Algumas conversas precisam acontecer. Mas sem as palavras certas, viram briga. Este guia te dá o roteiro para as situações mais difíceis.",
+    intro: "Algumas conversas precisam acontecer. Mas ditas do jeito errado, viram briga. Ditas no momento errado, viram muro. Este guia te dá o roteiro exato para cada situação difícil.",
     image: "https://i.imgur.com/OKY6vuh.jpeg",
     accordions: [
       {
-        title: "💬 Depois de uma Briga Feia",
-        content: "Como se aproximar sem parecer forçada. O que falar primeiro: comece reconhecendo a dor, não defendendo sua razão. Frase sugerida: 'Eu não quero que a gente fique assim. Posso te falar uma coisa?'. O que evitar: não trazer outros assuntos velhos logo de início."
+        title: "💬 Depois de uma Briga Feia — O que Fazer nas Próximas 24h",
+        content: `Linha do tempo prática:
+Nas primeiras 2h: Não tente resolver ainda. Respire. Se afaste com amor, não com raiva. Frase permitida: "Preciso de um tempo para me organizar. Depois a gente conversa."
+
+Após 2h a 6h: Quando se acalmar, aproxime-se com um gesto pequeno. Um copo de água, sentar perto. Sem palavras ainda.
+
+Após 6h a 24h: Abra a conversa com o sentimento, não com o fato. Frase: "Me machucou quando isso aconteceu. Não quero ficar assim com você."
+
+O que nunca fazer: trazer outras brigas antigas, falar no calor da raiva, dormir sem pelo menos dizer "a gente resolve isso."
+
+Checklist de reconciliação: 
+☐ Eu me acalmei antes de falar. 
+☐ Comecei pelo meu sentimento, não pela culpa dele. 
+☐ Ouvi sem interromper. 
+☐ Pedi desculpas pelo que foi meu. 
+☐ Não trouxe brigas antigas.`
       },
       {
-        title: "🧊 Quando o Silêncio Tomou Conta",
-        content: "Como quebrar o gelo sem parecer forçado. Perguntas simples que reaproximam: 'Você tá bem?' dito com genuína curiosidade já abre portas. O que não fazer: não fingir que está tudo bem enquanto algo está incomodando."
+        title: "🧊 Quando o Silêncio Tomou Conta — Como Quebrar o Gelo",
+        content: `5 formas práticas de reaproximação sem forçar:
+
+1. A pergunta simples: "Você tá bem?" dito com genuína curiosidade, olho no olho, sem cobrar resposta elaborada.
+2. O gesto sem palavra: Um café trazido, uma manta colocada, uma mensagem "pensei em você" no meio do dia.
+3. A memória boa: "Lembra quando a gente foi naquele lugar?" Reconecta sem precisar tocar no problema.
+4. O convite leve: "Quer assistir algo junto hoje à noite?" Sem pressão, sem agenda escondida.
+5. O toque singelo: Uma mão no ombro, um abraço de passagem. O corpo reconecta antes das palavras.
+
+O que não fazer: fingir que está tudo bem enquanto está guardando algo, cobrar que ele perceba o silêncio, usar o silêncio como punição.`
       },
       {
         title: "💔 Quando Você Quer se Aproximar Mas Não Sabe Como",
-        content: "Gestos pequenos que valem mais que palavras. Um café trazido sem pedir, uma mensagem no meio do dia, sentar perto sem exigir conversa. Frase sugerida: 'Eu sinto falta de nós dois.'."
+        content: `Diagnóstico rápido em checklist:
+☐ Você sente que vai parecer fraca se dar o primeiro passo?
+☐ Você espera que ele perceba e venha primeiro?
+☐ Você tenta se aproximar mas sai errado e vira briga?
+☐ Você não sabe mais o que ele gosta ou o que o toca?
+
+Ações concretas:
+Se marcou o primeiro: "Aproximar primeiro é força, não fraqueza. Quem ama age. Escolha uma frase pequena: Sinto sua falta."
+Se marcou o segundo: "Ele talvez também não saiba como chegar. Seja a ponte. Diga: Quero me reconectar com você."
+Se marcou o terceiro: "Escolha o momento certo. Peça: Tem um momento pra gente conversar?"
+Se marcou o quarto: "Pergunte com curiosidade genuína: O que tem te animado ultimamente? O que você precisaria que eu fizesse diferente?"`
       },
       {
-        title: "🗣️ Como Pedir Desculpas de Verdade",
-        content: "A diferença entre 'me desculpa se você se sentiu assim' e 'errei, me perdoa'. Estrutura: reconheça o erro, valide o sentimento do outro, diga o que vai fazer diferente. Exemplo: 'Errei quando falei daquele jeito. Sei que te magoei. Vou me cuidar mais nisso.'."
+        title: "🗣️ Como Pedir Desculpas de Verdade — O Roteiro Completo",
+        content: `Desculpa que cura: estrutura em 4 partes:
+Parte 1, O erro: "Eu errei quando..." (nome o que você fez, sem justificar ainda)
+Parte 2, O impacto: "Eu sei que isso te fez sentir..." (valide o sentimento dele)
+Parte 3, A responsabilidade: "Isso foi meu, não foi justo com você."
+Parte 4, O compromisso: "Vou me esforçar para..." (ação concreta, não promessa vaga)
+
+Exemplo completo: "Errei quando falei daquele jeito na frente das crianças. Sei que te humilhou e que isso doeu. Foi errado da minha parte. Vou me cuidar mais com as palavras, especialmente quando estou com raiva."
+
+Checklist antes de pedir desculpas: 
+☐ Eu já me acalmei. 
+☐ Sei exatamente o que foi meu nessa situação. 
+☐ Não vou justificar enquanto peço desculpas. 
+☐ Estou pronta para ouvir como ele se sentiu.`
       },
       {
-        title: "💡 Como Expressar o que Você Precisa Sem Virar Conflito",
-        content: "Troque acusação por sentimento. Em vez de 'você nunca me escuta' diga 'eu preciso que você me ouça agora, é importante pra mim'. Frases que aproximam versus frases que afastam. Aproximam: 'Eu preciso de...'. Afastam: 'Você sempre...' e 'Você nunca...'"
+        title: "💡 Como Dizer o que Você Precisa Sem Virar Conflito",
+        content: `A fórmula simples (comece com EU, não com VOCÊ):
+
+Em vez de: "Você nunca me escuta." 
+Diga: "Eu preciso que você me ouça agora. É importante pra mim."
+
+Em vez de: "Você só pensa em você." 
+Diga: "Eu me sinto sozinha quando você faz isso. Posso te contar?"
+
+Em vez de: "Você não me valoriza." 
+Diga: "Eu preciso me sentir valorizada. Uma coisa pequena que me faz muito bem é..."
+
+Em vez de: "Você nunca tem tempo pra mim." 
+Diga: "Sinto falta de tempo com você. Podemos criar um momento nosso essa semana?"
+
+Exercício prático: Escreva uma coisa que você precisa e nunca falou diretamente. Agora reescreva começando com "Eu preciso" ou "Eu sinto". Pratique em voz alta antes de falar com ele.`
       }
     ]
   }

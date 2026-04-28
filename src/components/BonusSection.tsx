@@ -29,12 +29,12 @@ export default function BonusSection({ onSelectBonus }: BonusSectionProps) {
 
   return (
     <section className="animate-in fade-in slide-in-from-bottom-2 duration-500 max-w-[560px] mx-auto px-6 py-6 pb-12">
-      <div className="grid md:grid-cols-2 gap-6 mb-12">
+      <div className="bonus-grid md:grid-cols-2 gap-6 mb-12">
         {BonusContent.map((bonus) => (
           <div 
             key={bonus.id}
             onClick={() => onSelectBonus(bonus.id)}
-            className="rounded-[16px] overflow-hidden cursor-pointer shadow-[0_8px_32px_rgba(0,0,0,0.4)] transition-transform duration-200 hover:scale-[1.03] aspect-[9/16]"
+            className="bonus-card rounded-[16px] overflow-hidden cursor-pointer shadow-[0_8px_32px_rgba(0,0,0,0.4)] transition-transform duration-200 hover:scale-[1.03] aspect-[9/16]"
           >
             <img 
               src={bonus.image} 
