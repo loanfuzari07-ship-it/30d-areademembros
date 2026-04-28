@@ -47,7 +47,7 @@ export default function BonusSection({ onSelectBonus }: BonusSectionProps) {
 
       <div className="bg-[#2c1a0e] rounded-[16px] p-8 border border-[rgba(212,160,80,0.1)]">
         <div className="text-[11px] tracking-[1px] text-primary font-body font-bold uppercase mb-2">
-          ✨ BÔNUS. INSPIRAÇÃO PARA SEU MOMENTO
+          ✨ INSPIRAÇÃO PARA SEU MOMENTO
         </div>
         <h2 className="font-headline text-[1.8rem] text-[#fff8ee] mb-4">Está sem palavras?</h2>
         <p className="font-body text-[0.9rem] text-[#c9a88a] mb-6">
