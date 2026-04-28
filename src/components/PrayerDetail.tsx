@@ -32,6 +32,13 @@ export default function PrayerDetail({ prayer, onBack }: PrayerDetailProps) {
       </button>
 
       <div className="relative h-[180px] w-full mb-6">
+        {/* Badge do Dia */}
+        <div className="absolute top-[12px] left-[12px] z-10 bg-[rgba(0,0,0,0.55)] border border-[rgba(212,160,80,0.6)] rounded-[20px] px-3 py-1">
+          <span className="font-body font-bold text-[0.75rem] text-[#d4a050] tracking-[2px] uppercase">
+            DIA {prayer.day}
+          </span>
+        </div>
+
         <img 
           src={phase?.image} 
           alt={prayer.title}
