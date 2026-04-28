@@ -7,7 +7,8 @@ import PrayerList from './PrayerList';
 import BonusSection from './BonusSection';
 import SupportSection from './SupportSection';
 import PrayerDetail from './PrayerDetail';
-import BonusDetail from './BonusDetail';
+import BonusSubmoduleList from './BonusSubmoduleList';
+import BonusSubmoduleContent from './BonusSubmoduleContent';
 import { prayers, BonusContent } from '@/lib/content-data';
 
 export type Tab = 'ORAÇÕES' | 'BÔNUS' | 'SUPORTE';
@@ -16,6 +17,7 @@ export default function MemberArea() {
   const [activeTab, setActiveTab] = useState<Tab>('ORAÇÕES');
   const [selectedPrayer, setSelectedPrayer] = useState<number | null>(null);
   const [selectedBonus, setSelectedBonus] = useState<number | null>(null);
+  const [selectedSubmodule, setSelectedSubmodule] = useState<number | null>(null);
 
   const handlePrayerSelect = (day: number) => {
     setSelectedPrayer(day);
@@ -23,6 +25,11 @@ export default function MemberArea() {
 
   const handleBonusSelect = (id: number) => {
     setSelectedBonus(id);
+    setSelectedSubmodule(null);
+  };
+
+  const handleSubmoduleSelect = (id: number) => {
+    setSelectedSubmodule(id);
   };
 
   const renderContent = () => {
@@ -36,7 +43,24 @@ export default function MemberArea() {
     if (selectedBonus !== null) {
       const bonus = BonusContent.find(b => b.id === selectedBonus);
       if (bonus) {
-        return <BonusDetail bonus={bonus} onBack={() => setSelectedBonus(null)} />;
+        if (selectedSubmodule !== null) {
+          const submodule = bonus.submodules.find(s => s.id === selectedSubmodule);
+          if (submodule) {
+            return (
+              <BonusSubmoduleContent 
+                submodule={submodule} 
+                onBack={() => setSelectedSubmodule(null)} 
+              />
+            );
+          }
+        }
+        return (
+          <BonusSubmoduleList 
+            bonus={bonus} 
+            onBack={() => setSelectedBonus(null)} 
+            onSelectSubmodule={handleSubmoduleSelect}
+          />
+        );
       }
     }
 
@@ -62,6 +86,7 @@ export default function MemberArea() {
         setActiveTab(tab);
         setSelectedPrayer(null);
         setSelectedBonus(null);
+        setSelectedSubmodule(null);
       }} />
     </div>
   );
