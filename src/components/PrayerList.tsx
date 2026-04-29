@@ -66,9 +66,8 @@ export default function PrayerList({ onSelectPrayer }: PrayerListProps) {
   return (
     <section className="animate-in fade-in slide-in-from-bottom-2 duration-500">
       <div className="boas-vindas">
-        <p className="bv-sub">Sua jornada começa aqui</p>
-        <h2 className="bv-titulo">Bem-vinda aos seus <span>30 dias</span> de oração guiada!</h2>
-        <p className="bv-texto">Cada dia foi preparado com intenção e propósito. Vá no seu ritmo, mas vá. A transformação começa quando você dá play.</p>
+        <p className="bv-sub">Sua jornada de restauração começa aqui</p>
+        <h2 className="bv-titulo">Bem-vinda aos seus <span>30 dias</span> de devocional guiado!</h2>
         <div className="bv-linha"></div>
       </div>
 
